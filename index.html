@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .form-field { margin: 0.5rem 0; display:block; }
+        label { display:block; margin-bottom:0.25rem; font-weight:600; }
+        input[type="text"], input[type="email"] { width:100%; max-width:800px; padding:0.4rem; box-sizing:border-box; }
+        .large-textarea { width:100%; max-width:900px; min-height:200px; padding:0.6rem; box-sizing:border-box; font-size:1rem; }
+        form { margin-top:0.75rem; margin-bottom:1.5rem; }
+    </style>
+</head>
+<body>
+    <h1>HTML (HyperText Markup Language) Project</h1>
+    <!-- NAV Bar -->
+    <nav>
+        <ul>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Work">Work</a></li>
+            <li><a href="#Resume">Resume</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- About Section -->
+    <section id="About">
+        <h2>About</h2>
+        <p>This is the About section of the HTML project.</p>
+    </section>
+
+    <!-- Work Section -->
+    <section id="Work">
+        <h2>Work</h2>
+        <p>This is the Work section of the HTML project.</p>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name">
+            <br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <br>
+            <label for="Work">What work are you good at:</label>
+            <textarea id="resume-comments" name="resume_comments" class="large-textarea" placeholder="What Job are you good at?"></textarea>
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="Resume">
+        <h2>Resume</h2>
+        <p>This is the Resume section of the HTML project.</p>
+        <form action="#" method="post">
+            <div class="form-field">
+                <label for="resume-comments">Resume notes or summary</label>
+                <textarea id="resume-comments" name="resume_comments" class="large-textarea" placeholder="Paste a short resume summary, achievements, or notes..."></textarea>
+            </div>
+            <button type="submit">Save</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="Contact">
+        <h2>Contact</h2>
+        <p>This is the Contact section of the HTML project.</p>
+        <form action="#" method="post">
+            <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="contact_name">
+            </div>
+            <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="contact_email">
+            </div>
+            <div class="form-field">
+                <label for="contact-message">Message / Comments</label>
+                <textarea id="contact-message" name="contact_message" class="large-textarea" placeholder="Write your message or contact details here..."></textarea>
+            </div>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+
+</body>
+</html>
